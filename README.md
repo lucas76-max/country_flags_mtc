@@ -1,5 +1,7 @@
 # Pride Country Flags Mod
 
+- Patch for MultiCraft servers -
+
 Pride Country Flags adds a variety of animated country flags in [Minetest](https://minetest.net/).
 
 The flags are named by their 2-letter [ISO-3166 country code](https://www.iso.org/iso-3166-country-codes.html).
